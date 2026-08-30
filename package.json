@@ -20,9 +20,9 @@
   "devDependencies": {
     "autod": "^3.1.0",
     "coffee": "^5.2.2",
-    "egg-bin": "^4.14.1",
+    "egg-bin": "^6.13.0",
     "egg-ci": "^1.13.1",
-    "eslint": "^6.8.0",
+    "eslint": "^10.8.1",
     "eslint-config-egg": "^8.0.1",
     "mm": "^2.5.0"
   },
